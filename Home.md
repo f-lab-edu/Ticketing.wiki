@@ -27,6 +27,3 @@
 
 ## 🛠 패키지 구조
 - 도메인 별 > 계층 별
-
-## 🛠 ERD
-https://www.erdcloud.com/d/pjWeZ3dTkdPQcr3ZD
