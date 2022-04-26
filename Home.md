@@ -6,8 +6,8 @@
 - 코드 컨벤션 준수하여 코드 통일성 유지
 
 ## 🛠 기술스택
-- Java 8 or 11 or 17 (버전 선택 중)
-- Spring Boot 2.6.6 (현재 최신 GA 버전)
+- Java 11
+- Spring Boot 2.6.7 (현재 최신 GA 버전)
 - Gradle Kotlin DSL
 - Spring Cloud (추후)
 - Spring Security
