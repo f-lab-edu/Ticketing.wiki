@@ -19,6 +19,11 @@
 ## 🛠 Git Branch 전략
 - Git Flow
 
+1. master  : 완성된 버전 브랜치
+2. develop : 다음 버전을 개발하는 브랜치
+3. feature : 기능을 개발하는 브랜치
+4. hotfix  : 완성된 버전에서 발생한 버그를 수정 하는 브랜치
+
 ## 🛠 Code Convention
 - 기본 코드 스타일은 **Google Code Style** 을 사용한다.
   - (https://google.github.io/styleguide/javaguide.html)
