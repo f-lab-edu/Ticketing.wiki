@@ -20,10 +20,35 @@
 - Git Flow
 
 ## 🛠 Code Convention
-- Google Code Style (https://google.github.io/styleguide/javaguide.html)
-- 추가 변경사항
+- 기본 코드 스타일은 **Google Code Style** 을 사용한다.
+  - (https://google.github.io/styleguide/javaguide.html)
+- 기본 스타일에서 변경 목록
   - 탭 4칸
   - 행 길이 240
 
 ## 🛠 패키지 구조
 - 도메인 별 > 계층 별
+  
+- ticketing
+  - server
+    - global
+      - config
+      - dto
+      - exception
+      - factory
+      - health
+      - redis
+      - security
+      - validator
+    - movie
+      - application
+      - domain
+      - service
+    - payment
+      - application
+      - domain
+      - service
+    - user
+      - application
+      - domain
+      - service
