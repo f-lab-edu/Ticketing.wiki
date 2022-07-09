@@ -11,7 +11,7 @@
 ![04_네비게이션](https://user-images.githubusercontent.com/60608509/177039882-eacdbef9-c508-4e45-adc1-7fc1cb36247c.png)
 ![05_패스워드 변경](https://user-images.githubusercontent.com/60608509/177039883-b26e6a21-9cad-4ed9-9efb-a02a9eb3ad3d.png)
 ![06_예매목록](https://user-images.githubusercontent.com/60608509/177039884-31130554-9eec-44f2-a487-3a4d37e00a2a.png)
-![07_영수증 상세정보](https://user-images.githubusercontent.com/60608509/178091375-bfbff972-e763-418a-8681-beba3d4577ae.png)
+![07_영수증 상세정보](https://user-images.githubusercontent.com/60608509/178091413-989dfdd9-1ef7-4729-8589-ca516bb1f00e.png)
 ![08_회원탈퇴](https://user-images.githubusercontent.com/60608509/177039886-20c2647f-f1be-4a9b-a7ff-cdc2c2cdd715.png)
 ![09_상영시간목록](https://user-images.githubusercontent.com/60608509/177039888-c7dc2a0a-e585-4967-a218-c88e4971d4bc.png)
 ![10_인원선택](https://user-images.githubusercontent.com/60608509/177039889-f1bfa213-b573-46ea-b41e-c7d24d57b506.png)
