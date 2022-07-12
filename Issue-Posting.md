@@ -1,4 +1,4 @@
-###1. 다이어그램 mermaid 사용 배경(서론)  
+### 1. 다이어그램 mermaid 사용 배경(서론)  
 https://kdhyo98.tistory.com/86
 
 2. Groovy Gradle vs Kotlin Gradle  
